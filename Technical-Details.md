@@ -32,6 +32,9 @@ Data is split into chunks of size equivalent to the maximum address payload size
 Ledger transactions are archive transactions which store a text file indexing archives.  The data content consists of one transaction id per line, in text.  The root ledger contains only one transaction.
 
 ## Data Format
-TODO
+![file formatting example](http://bitfossil.com/8a21a497616376e6b83521baa8ae7d3e9290cc5703bb628ed0e9a50c97affedc/This%20is%20a%20long%20test%20file.jpg)
+![message formatting example](http://bitfossil.com/8a21a497616376e6b83521baa8ae7d3e9290cc5703bb628ed0e9a50c97affedc/A%20small%20message.jpg)
+
+![Currently recognized delimiters.](http://bitfossil.com/8a21a497616376e6b83521baa8ae7d3e9290cc5703bb628ed0e9a50c97affedc/delimiters.jpg)
 
 in Main.cs: CreateLedgerFile() stores data, CreateAddressArrayFromTransactionID, AddressArrayToLedger, and ConvertAddressArrayToFile interpret it
